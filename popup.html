@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carnival Redactor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Plus+Jakarta+Sans:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="dashboard">
+    <!-- Header -->
+    <header class="header">
+      <div class="logo-area">
+        <span class="logo-emoji">🎭</span>
+        <div>
+          <h1 class="title">Carnival Redactor</h1>
+          <p class="subtitle">Purified Browsing Experience</p>
+        </div>
+      </div>
+      <div class="status-badge">
+        <span class="pulse-dot"></span>
+        <span class="status-text">Active</span>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="stats-container">
+      <div class="stat-card">
+        <div class="stat-icon">👁️</div>
+        <div class="stat-content">
+          <span class="stat-label">Elements Redacted</span>
+          <h2 id="redacted-count" class="stat-val">0</h2>
+        </div>
+      </div>
+
+      <div class="stat-card">
+        <div class="stat-icon">🛡️</div>
+        <div class="stat-content">
+          <span class="stat-label">Routes Deflected</span>
+          <h2 id="deflected-count" class="stat-val">0</h2>
+        </div>
+      </div>
+    </main>
+
+    <!-- Actions Footer -->
+    <footer class="footer">
+      <button id="reset-btn" class="btn btn-secondary">
+        <span class="btn-icon">🔄</span> Reset Statistics
+      </button>
+      <div class="credits">
+        <span>Target: carnival.hackclub.com</span>
+      </div>
+    </footer>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

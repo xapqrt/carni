@@ -1,0 +1,38 @@
+/*
+ * Static hide rules for navigation links to /bounties and /explore
+ * Targets both relative and absolute links, with or without trailing slashes.
+ */
+a[href="/bounties"],
+a[href="/bounties/"],
+a[href*="/bounties?"],
+a[href*="/bounties#"],
+a[href$="/bounties"],
+a[href$="/bounties/"],
+a[href*="/bounties/"],
+a[href="/explore"],
+a[href="/explore/"],
+a[href*="/explore?"],
+a[href*="/explore#"],
+a[href$="/explore"],
+a[href$="/explore/"],
+a[href*="/explore/"],
+a[href="/shop"],
+a[href="/shop/"],
+a[href*="/shop?"],
+a[href*="/shop#"],
+a[href$="/shop"],
+a[href$="/shop/"],
+a[href*="/shop/"] {
+  display: none !important;
+}
+
+/* 
+ * Immediate blanking rule when a forbidden route is detected.
+ * The content script will apply this attribute to <html> immediately at document_start.
+ */
+html[data-forbidden-route="true"] {
+  display: none !important;
+}
+html[data-forbidden-route="true"] body {
+  display: none !important;
+}
